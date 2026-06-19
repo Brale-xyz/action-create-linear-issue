@@ -54,7 +54,7 @@ jobs:
     steps:
       - name: Create the Linear Issue
         id: createIssue
-        uses: ctriolo/action-create-linear-issue@v1
+        uses: Brale-xyz/action-create-linear-issue@v1
         with:
           linear-api-key: ${{secrets.LINEAR_API_KEY}}
           linear-team-key: "CHR"

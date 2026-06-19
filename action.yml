@@ -43,7 +43,7 @@ outputs:
   linear-attachment-id:
     description: "The Linear attachment's uniquie identifier. (UUID)"
 runs:
-  using: "node16"
+  using: "node24"
   main: "dist/index.js"
 branding:
   icon: "checklist"
